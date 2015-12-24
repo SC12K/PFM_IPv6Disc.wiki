@@ -12,13 +12,15 @@ IPv6 Documentación
     Dibujo de las partes de la dirección y/o cabecera
 
 IPv6 LocalLab
-    * GNS3
-    * lore
+
+    Documentación GNS3
+    Instalación (GNS3, VB, Imagenes, Conf)
+    Construcción Lab
 
 IPv4 y IPv6 Honeypot
-    * Honeypot en local
-    * Contratar VPS
-    * Despliegue honeypot en real IPv4
-    * Analisi
-    * Despliegue honeypot en real IPv6
-    * Analisi
+    Honeypot en local
+    Contratar VPS
+    Despliegue honeypot en real IPv4
+    Analisi
+    Despliegue honeypot en real IPv6
+    Analisi
