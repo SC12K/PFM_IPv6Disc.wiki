@@ -8,7 +8,7 @@ IPv6 Documentación
         * Cisco
         * Linux
         * Windows
-        * Mac OS X
+        Mac OS X
     * Dibujo de las partes de la dirección y/o cabecera
 
 IPv6 LocalLab
