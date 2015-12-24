@@ -1,10 +1,10 @@
 # Tareas
 
 IPv6 Documentación
-    - Entender enrolamiento
-    - Direccionamiento
-    - Calculo de IPv6
-        - Cisco
+    .- Entender enrolamiento
+    .- Direccionamiento
+    .- Calculo de IPv6
+        .- Cisco
         - Linux
         - Windows
         - Mac OS X
