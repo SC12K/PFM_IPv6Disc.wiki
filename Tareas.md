@@ -18,6 +18,7 @@ IPv6 LocalLab
     Construcción Lab
 
 IPv4 y IPv6 Honeypot
+
     Honeypot en local
     Contratar VPS
     Despliegue honeypot en real IPv4
