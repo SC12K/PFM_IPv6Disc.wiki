@@ -1,5 +1,5 @@
 # IPv6 Discovering
 
 ### [Descripción](Descripcion)
-### Hitos
-### Tareas
+### [Hitos](Hitos)
+### [Tareas](Tareas)
