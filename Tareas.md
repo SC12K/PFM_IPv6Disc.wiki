@@ -2,14 +2,14 @@
 
 IPv6 Documentación
 
-    * Entender enrolamiento
-    * Direccionamiento
-    * Calculo de IPv6
-        * Cisco
-        * Linux
-        * Windows
+    Entender enrolamiento
+    Direccionamiento
+    Calculo de IPv6
+        Cisco
+        Linux
+        Windows
         Mac OS X
-    * Dibujo de las partes de la dirección y/o cabecera
+    Dibujo de las partes de la dirección y/o cabecera
 
 IPv6 LocalLab
     * GNS3
