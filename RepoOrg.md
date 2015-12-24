@@ -1,4 +1,4 @@
 # Organización del repositorio
 
-     `/
-      |`
+     /
+     |
