@@ -1,7 +1,8 @@
 # Enlaces
 ### Mail de pablo (Lectura oblligada):
 
-    [https://www.ripe.net/publications/docs/ripe-655#intro](https://www.ripe.net/publications/docs/ripe-655#intro)
+[https://www.ripe.net/publications/docs/ripe-655#intro](https://www.ripe.net/publications/docs/ripe-655#intro)
+
     [https://www.ripe.net/about-us/press-centre/understanding-ip-addressing](https://www.ripe.net/about-us/press-centre/understanding-ip-addressing)
     [http://ipv6.com/articles/general/IPv6-Addressing.htm](http://ipv6.com/articles/general/IPv6-Addressing.htm)
     [https://www.ripe.net/participate/member-support/new-lir/ipv6_reference_card.pdf](https://www.ripe.net/participate/member-support/new-lir/ipv6_reference_card.pdf)
