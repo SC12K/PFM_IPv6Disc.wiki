@@ -29,7 +29,7 @@
 
 [Privacy Extensions for Stateless Address Autoconfiguration in IPv6](https://tools.ietf.org/html/rfc4941)
 
-****Unique Local IPv6 Unicast Addresses
+**Unique Local IPv6 Unicast Addresses**
 
 [https://tools.ietf.org/html/rfc4193](https://tools.ietf.org/html/rfc4193)
 
