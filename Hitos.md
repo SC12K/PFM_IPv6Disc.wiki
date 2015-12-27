@@ -11,19 +11,23 @@ BotSearcher
 
     Realiza las tareas básicas de rastreo y centraliza la información estructurada para
     su post-procesado.
+    TECNOLOGIA:
 
 Base de Datos
 
     Contiene almacenada toda la información que recogen los bots además de información
     adicional obtenida de los modelos de post-procesado.
+    TECNOLOGIA: MySQL
 
 Gestor de Modulos de Post-proceso
 
     Esta aplicación permite ver de una forma intuitiva y organizada los datos
     recolectados y procesar esta información con módulos adicionales.
+    TECNOLOGIA:
 
 Módulos Básicos
 
     El gestor de módulos deberá ir acompañado de módulos básicos que permitan realizar
     algunas operaciones básicas a modo de muestra. Terceros tienen que poder desarrollar
     sus propios módulos.
+    TECNOLOGIA:
