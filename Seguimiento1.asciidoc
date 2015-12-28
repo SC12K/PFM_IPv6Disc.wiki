@@ -11,8 +11,21 @@
     |Link-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * 10...
     |Site-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * 11...
     |Global Unicast                 |        Prefix   : Subnet : interfaceID  |
+    +-------------------------------+-----------------------------------------+
 
 ##### Multicast
+
+###### Predefined Multicast
+
+    +-------------------------------+-----------------------------------------+
+    |All-nodes interface-local      | FF01:0000:0000:0000:0000:0000:0000:0001 |
+    |All-nodes link-local           | FF02:0000:0000:0000:0000:0000:0000:0001 |
+    |All-routers interface-local    | FF01:0000:0000:0000:0000:0000:0000:0002 |
+    |All-routers link-local         | FF02:0000:0000:0000:0000:0000:0000:0002 |
+    |All-routers site-local         | FF05:0000:0000:0000:0000:0000:0000:0002 |
+    +-------------------------------+-----------------------------------------+
+
+##### Prefijos
 
 #### IPv6 conversiones
 ##### Implementación IPv6 en cada OS (Mac, Linux, Windows)
@@ -42,8 +55,6 @@
     +--+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
     |96|     prefix                                    |    v4(32)     |
     +--+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
-
-##### Prefijos
 
 #### Honeypot
 
