@@ -26,6 +26,13 @@
     |Solicited-Node Address         | FF02:0000:0000:0000:0000:0001:FFXX:XXXX |
     +-------------------------------+-----------------------------------------+
 
+##### Requiered Anycast Address
+
+    Identificador de interfaz a 0. Este paquete será entregado a un router de la subred.
+    +------------------------------------------------+----------------+
+    |                   subnet prefix                | 00000000000000 |
+    +------------------------------------------------+----------------+
+
 ##### Prefijos
 
 #### IPv6 conversiones
