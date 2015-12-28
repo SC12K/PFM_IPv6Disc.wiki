@@ -74,3 +74,9 @@
 #### Honeypot
 
 #### Scripts de búsqueda, conexión, esqueleto y esquema.
+
+-----------------------------------------------------------
+#### Objetivos semanales
+- Tener mirado el honeypot bien
+- Elegir VPS, broker, etc.
+- Terminar las lecturas y añadir lo encontrado a reglas
