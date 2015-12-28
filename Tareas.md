@@ -4,7 +4,7 @@
 
 IPv6 Documentación
 
-    Entender enrolamiento
+    Entender enrutamiento
     Direccionamiento
     Calculo de IPv6
         Cisco
