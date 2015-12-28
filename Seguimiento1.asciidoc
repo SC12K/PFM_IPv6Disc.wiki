@@ -1,15 +1,17 @@
 # Seguimiento 1 28/10/2015
 
 #### IPv6 Resumen
-    +-------------------------------+---------------------------------------+
-    |Sin Especificar                |0000|0000|0000|0000|0000|0000|0000|0000|
-    +-------------------------------+---------------------------------------+
-    |LoopBack                       | 0:0:0:0:0:0:0:1
-    |IPv4-Compatible IPv6           | 0:0:0:0:0:0:ip:v4
-    |IPv4-Mapped IPv6               | 0:0:0:0:0:FFFF:ip:
-    |Link-Local IPv6 Unicast        | 
-    |Site-Local IPv6 Unicast        | 
 
+##### Direccionamiento
+    +-------------------------------+-----------------------------------------+
+    |Sin Especificar                | 0000:0000:0000:0000:0000:0000:0000:0000 |
+    |LoopBack                       | 0000:0000:0000:0000:0000:0000:0000:0001 |
+    |IPv4-Compatible IPv6           | 0000:0000:0000:0000:0000:0000:ipv4:ipv4 |
+    |IPv4-Mapped IPv6               | 0000:0000:0000:0000:0000:FFFF:ipv4:ipv4 |
+    |Link-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * --> top bits 10
+    |Site-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * --> top bits 11
+
+##### Multicast
 
 #### IPv6 conversiones
 ##### Implementación IPv6 en cada OS (Mac, Linux, Windows)
