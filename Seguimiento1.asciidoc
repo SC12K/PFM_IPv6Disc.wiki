@@ -1,13 +1,13 @@
 # Seguimiento 1 28/10/2015
 
 #### IPv6 Resumen
-    +-----------------------+-----------------------------------------------------------------+
-    |Sin Especificar:       | 0:0:0:0:0:0:0:0
-    |LoopBack:              | 0:0:0:0:0:0:0:1
-    |IPv4-Compatible IPv6:  | 0:0:0:0:0:0:ip:v4
-    |IPv4-Mapped IPv6:      | 0:0:0:0:0:FFFF:ip:
-    |Link-Local IPv6 Unicast| 
-    |Site-Local IPv6 Unicast| 
+    +-------------------------+---------------------------------------------------------------+
+    |Sin Especificar:         |0 0 0 0|0 0 0 0|0 0 0 0|0 0 0 0|0 0 0 0|0 0 0 0|0 0 0 0|0 0 0 0|
+    |LoopBack:                | 0:0:0:0:0:0:0:1
+    |IPv4-Compatible IPv6:    | 0:0:0:0:0:0:ip:v4
+    |IPv4-Mapped IPv6:        | 0:0:0:0:0:FFFF:ip:
+    |Link-Local IPv6 Unicast  | 
+    |Site-Local IPv6 Unicast  | 
 
 
 #### IPv6 conversiones
