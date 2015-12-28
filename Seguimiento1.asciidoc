@@ -10,6 +10,7 @@
     |IPv4-Mapped IPv6               | 0000:0000:0000:0000:0000:FFFF:ipv4:ipv4 |
     |Link-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * 10...
     |Site-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * 11...
+    |Global Unicast                 |        Prefix   : Subnet : interfaceID  |
 
 ##### Multicast
 
