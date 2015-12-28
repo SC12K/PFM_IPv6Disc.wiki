@@ -31,3 +31,6 @@ Módulos Básicos
     algunas operaciones básicas a modo de muestra. Terceros tienen que poder desarrollar
     sus propios módulos.
     TECNOLOGIA:
+
+
+![BasicStructure](https://raw.githubusercontent.com/SC12K/PFM_IPv6Disc/master/Documentaci%C3%B3n/BasicStructure.png)
