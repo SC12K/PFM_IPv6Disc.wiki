@@ -2,6 +2,11 @@
 
 #### IPv6 Resumen
 
+    Sin Especificar:         0:0:0:0:0:0:0:0
+    LoopBack:                0:0:0:0:0:0:0:1
+    IPv4-Compatible IPv6:    0:0:0:0:0:0:ip:v4
+    IPv4-Mapped IPv6:        0:0:0:0:0:FFFF:ip:v4
+
 #### IPv6 conversiones
 ##### Implementación IPv6 en cada OS (Mac, Linux, Windows)
 
