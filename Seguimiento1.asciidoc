@@ -34,6 +34,12 @@
     +------------------------------------------------+----------------+
 
 ##### Prefijos
+        
+    2000::/3  --> IANA marca que las IP Unicast deben empezar por los bits 001.
+    2000::/23 --> RIR
+    2000::/32 --> ISP
+    2000::/48 --> 16 bits para la subred
+    2000::/64 --> 64 bits para la Interfaz ID
 
 #### IPv6 conversiones
 ##### Implementación IPv6 en cada OS (Mac, Linux, Windows)
