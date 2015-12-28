@@ -8,8 +8,8 @@
     |LoopBack                       | 0000:0000:0000:0000:0000:0000:0000:0001 |
     |IPv4-Compatible IPv6           | 0000:0000:0000:0000:0000:0000:ipv4:ipv4 |
     |IPv4-Mapped IPv6               | 0000:0000:0000:0000:0000:FFFF:ipv4:ipv4 |
-    |Link-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * --> top bits 10
-    |Site-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * --> top bits 11
+    |Link-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * 10...
+    |Site-Local IPv6 Unicast        | FE*X:XXXX:XXXX:XXXX:YYYY:YYYY:YYYY:YYYY | * 11...
 
 ##### Multicast
 
