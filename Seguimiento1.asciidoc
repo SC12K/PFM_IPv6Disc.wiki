@@ -2,8 +2,6 @@
 
 #### IPv6 Resumen
 
-    loreipsum
-
 #### IPv6 conversiones
 ##### Implementación IPv6 en cada OS (Mac, Linux, Windows)
 
