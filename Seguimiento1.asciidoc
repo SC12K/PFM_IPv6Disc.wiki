@@ -36,7 +36,7 @@
 
 ##### Prefijos
 
-http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-address-assignments.xhtml
+http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-address-assignments.xhtml[IPv6 Global Unicast Address Assignments]
 
     2000::/3  --> IANA marca que las IP Unicast deben empezar por los bits 001.
     2000::/23 --> RIR
