@@ -43,3 +43,4 @@
 [https://getipv6.info/display/IPv6/IPv6+Addressing+Plans](https://getipv6.info/display/IPv6/IPv6+Addressing+Plans)
 
 [http://pages.uoregon.edu/joe/ipv6-training/ipv6-training.ppt](http://pages.uoregon.edu/joe/ipv6-training/ipv6-training.ppt)  DIAPOS 113 a 131
+
