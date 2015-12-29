@@ -44,4 +44,4 @@
 
 [http://pages.uoregon.edu/joe/ipv6-training/ipv6-training.ppt](http://pages.uoregon.edu/joe/ipv6-training/ipv6-training.ppt)  DIAPOS 113 a 131
 
-[WhoIs IPv6](http://www.potaroo.net/cgi-bin/ipv6addr): da info sobre el tipo de url
+[WhoIs IPv6](http://www.potaroo.net/cgi-bin/ipv6addr): da info sobre el tipo de IPv6
