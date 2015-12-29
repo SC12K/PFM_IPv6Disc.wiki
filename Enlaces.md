@@ -45,3 +45,4 @@
 [http://pages.uoregon.edu/joe/ipv6-training/ipv6-training.ppt](http://pages.uoregon.edu/joe/ipv6-training/ipv6-training.ppt)  DIAPOS 113 a 131
 
 [WhoIs IPv6](http://www.potaroo.net/cgi-bin/ipv6addr): da info sobre el tipo de IPv6
+Ejemplo con el www.elmundo.es ([info](http://www.potaroo.net/cgi-bin/ipv6addr?pfx=2001%3A67c%3A2294%3A1000%3A%3Af109), ping -6 para sacar IPv6)
