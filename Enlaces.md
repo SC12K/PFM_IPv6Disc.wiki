@@ -32,8 +32,6 @@
 
 [Privacy Extensions for Stateless Address Autoconfiguration in IPv6](https://tools.ietf.org/html/rfc4941)
 
-**Unique Local IPv6 Unicast Addresses**
-
 [https://tools.ietf.org/html/rfc4193](https://tools.ietf.org/html/rfc4193)
 
 [http://www.networkworld.com/article/2298543/lan-wan/chapter-10--implementing-ipv6.html](http://www.networkworld.com/article/2298543/lan-wan/chapter-10--implementing-ipv6.html)
@@ -46,3 +44,8 @@
 
 [WhoIs IPv6](http://www.potaroo.net/cgi-bin/ipv6addr): da info sobre el tipo de IPv6
 Ejemplo con el elmundo.es ([info](http://www.potaroo.net/cgi-bin/ipv6addr?pfx=2001%3A67c%3A2294%3A1000%3A%3Af109), ping -6 para sacar IPv6)
+
+### VPS y brokers
+http://hosting.4or6.com/
+https://www.sixxs.net/wiki/IPv6_Enabled_VPS_Hosting
+Tips para manejar IPv6 en un VPS linux: https://www.digitalocean.com/community/tutorials/how-to-configure-tools-to-use-ipv6-on-a-linux-vps
