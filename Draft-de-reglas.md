@@ -9,7 +9,7 @@
 - Bits U y G (70 y 71). Indican scope universal y group addressing. Con lo que para una dirección global normal deberán ser 1 y 0 respectivamente. (No es cierto en el 100% de los casos ya que depende de implementaciones particulares)
 - Algunos IID se generan por números aleatorios, hashes y similares, con lo que no se puede dar una regla cerrada
 - Recorrer el espacio de IPv4- embedded IPv6. Contando con que el prefijo más estandarizado es el /96 pero que puede haber más versiones (en seguimiento 1).
-- Aplicar prefijos MAC conocidos http://standards-oui.ieee.org/oui/oui.txt http://www.cavebear.com/archive/cavebear/Ethernet/Ethernet.txt
+- Aplicar prefijos MAC conocidos y recorrer sus posibles espacios al formar IID. http://standards-oui.ieee.org/oui/oui.txt http://www.cavebear.com/archive/cavebear/Ethernet/Ethernet.txt
 
 ## Prefijo
 - Contactar a multicast “all NTP servers on the internet” (FF0E::101) y analizar sus direcciones para obtener los prefijos (o posibles).
