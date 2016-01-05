@@ -94,12 +94,17 @@ http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-ad
     +-------------+-------------+-------+------+-------------+
 
     Prefix: Prefijo de 32 bits: 2001:0000:
+
     Server IPv4: Dirección IPv4 del servidor Teredo
+
     Flags: 16 bits de flags:
         "0x8000" - Detrás de NAT
         "0x0000" - No detrás de NAT
+
     Port: "mapped UDP port" ufuscado del servicio Teredo.
+
     Client IPv4: "mapped IPv4 address" ofuscada del cliente Teredo.
+
 
 ### Direccionanmiento RedIris
 [redIris](http://www.rediris.es/conectividad/direccionamientoipv6day.html)
