@@ -13,6 +13,7 @@
 
 ## Prefijo
 - Contactar a multicast “all NTP servers on the internet” (FF0E::101) y analizar sus direcciones para obtener los prefijos (o posibles).
+
 ## Random
 - ¿Bombardear a @multicast para sacar info de prefijos o hosts?
 - Búsqueda DNS: Obtener un gran número de nombres de dominios/webs y realizar las busquedas de las direcciones IPv6 de dichos dominios. Esto nos puede dar un conjunto de prefijos. [PoC](https://github.com/SC12K/PFM_IPv6Disc/blob/master/Pruebas/test.txt)
