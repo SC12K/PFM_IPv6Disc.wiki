@@ -36,7 +36,7 @@
 
 ##### Prefijos
 
-http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-address-assignments.xhtml[IPv6 Global Unicast Address Assignments]
+[IPv6 Global Unicast Address Assignments](http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-address-assignments.xhtml)
 
     2000::/3  --> IANA marca que las IP Unicast deben empezar por los bits 001.
     2000::/23 --> RIR
@@ -88,7 +88,6 @@ http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-ad
 * 2002::/16  Indica que es una red IPv6 mapeada a IPv4 y utilizara las direcciones IPv4 192.88.99.X como _gateway_ para la interconexion.
 * 2001::/32  Usado por el procotolo de túneles _Teredo_ que permite hacer _tunneling_ IPv6 sobre redes IPv4 en Internet
 
-### Direccionanmiento RedIris
     +-------------+-------------+-------+------+-------------+
     | Prefix      | Server IPv4 | Flags | Port | Client IPv4 |
     +-------------+-------------+-------+------+-------------+
@@ -100,7 +99,7 @@ http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-ad
     Port: "mapped UDP port" ufuscado del servicio Teredo.
     Client IPv4: "mapped IPv4 address" ofuscada del cliente Teredo.
 
-
+### Direccionanmiento RedIris
 [redIris](http://www.rediris.es/conectividad/direccionamientoipv6day.html)
 
 [TLA Assigment](https://tools.ietf.org/html/rfc2374#section-3.1)
