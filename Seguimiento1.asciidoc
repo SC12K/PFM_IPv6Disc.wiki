@@ -99,6 +99,11 @@ http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-ad
     Port: "mapped UDP port" ufuscado del servicio Teredo.
     Client IPv4: "mapped IPv4 address" ofuscada del cliente Teredo.
 
+### Direccionanmiento RedIris
+[redIris](http://www.rediris.es/conectividad/direccionamientoipv6day.html)
+
+    +--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+
+
 #### Honeypot
 
 #### Scripts de búsqueda, conexión, esqueleto y esquema.
