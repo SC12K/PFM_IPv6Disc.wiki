@@ -86,7 +86,8 @@ http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-ad
 * ::ffff:0:0/96  Direcciones IPv4 mapeadas en IPv6. Se utilizan para interconexiones de protocolos IPv4 e Ipv6.
 * 64:ff9b::/96  Direcciones IPv6 generadas automaticamente a partir de IPv4.
 * 2002::/16  Indica que es una red IPv6 mapeada a IPv4 y utilizara las direcciones IPv4 192.88.99.X como _gateway_ para la interconexion.
-* 2001::/32  Usado por el procotolo de túneles _Teredo_ que permite hacer _tunneling_ IPv6 sobre redes IPv4 en Internet.
+* 2001::/32  Usado por el procotolo de túneles _Teredo_ que permite hacer _tunneling_ IPv6 sobre redes IPv4 en Internet
+
 ### Direccionanmiento RedIris
     +-------------+-------------+-------+------+-------------+
     | Prefix      | Server IPv4 | Flags | Port | Client IPv4 |
