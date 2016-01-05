@@ -45,6 +45,8 @@
 [WhoIs IPv6](http://www.potaroo.net/cgi-bin/ipv6addr): da info sobre el tipo de IPv6
 Ejemplo con el elmundo.es ([info](http://www.potaroo.net/cgi-bin/ipv6addr?pfx=2001%3A67c%3A2294%3A1000%3A%3Af109), ping -6 para sacar IPv6)
 
+
+[Base de datos de IP's IPv6 2014](https://www.myip.ms/browse/comp_ip6/11200)
 ### VPS y brokers
 - https://en.wikipedia.org/wiki/List_of_IPv6_tunnel_brokers
 - http://hosting.4or6.com/
