@@ -88,8 +88,8 @@ http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-ad
 * 2002::/16  Indica que es una red IPv6 mapeada a IPv4 y utilizara las direcciones IPv4 192.88.99.X como _gateway_ para la interconexion.
 * 2001::/32  Usado por el procotolo de túneles _Teredo_ que permite hacer _tunneling_ IPv6 sobre redes IPv4 en Internet.
 
-
-    `+-------------+-------------+-------+------+-------------+
+### Direccionanmiento RedIris
++-------------+-------------+-------+------+-------------+
     | Prefix      | Server IPv4 | Flags | Port | Client IPv4 |
     +-------------+-------------+-------+------+-------------+
     Prefix: Prefijo de 32 bits: 2001:0000:
@@ -98,9 +98,9 @@ http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-ad
         "0x8000" - Detrás de NAT
         "0x0000" - No detrás de NAT
     Port: "mapped UDP port" ufuscado del servicio Teredo.
-    Client IPv4: "mapped IPv4 address" ofuscada del cliente Teredo.`
+    Client IPv4: "mapped IPv4 address" ofuscada del cliente Teredo.
 
-### Direccionanmiento RedIris
+
 [redIris](http://www.rediris.es/conectividad/direccionamientoipv6day.html)
 
 [TLA Assigment](https://tools.ietf.org/html/rfc2374#section-3.1)
