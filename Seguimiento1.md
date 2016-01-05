@@ -101,6 +101,15 @@ http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-ad
 
 ### Direccionanmiento RedIris
 [redIris](http://www.rediris.es/conectividad/direccionamientoipv6day.html)
+[TLA Assigment](https://tools.ietf.org/html/rfc2374#section-3.1)
+[Sub-TLA Assigment](https://tools.ietf.org/html/rfc2928#section-2)
+
+         Public Topology      Site Top.       Interface ID
+    <----------48----------><----16----><-----------64---------->
+
+    Todas las direcciones de RedIris empiean por 2001 ya que los 3 primeros bits deben ser 001 y la TLA ID es 0x0001.
+    Solo existen desde 2001:0000::/29 hasta 2001:07F8::/29. Las demás no estan cedidas usando esta asignación.
+    De 2001:0800::/29 a 2001:FFF8::/29 uso futuro.
 
 #### Honeypot
 
