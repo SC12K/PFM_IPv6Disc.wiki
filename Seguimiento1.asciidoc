@@ -102,8 +102,6 @@ http://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-ad
 ### Direccionanmiento RedIris
 [redIris](http://www.rediris.es/conectividad/direccionamientoipv6day.html)
 
-    +--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+
-
 #### Honeypot
 
 #### Scripts de búsqueda, conexión, esqueleto y esquema.
