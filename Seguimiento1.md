@@ -109,9 +109,11 @@
          Public Topology      Site Top.       Interface ID
     <----------48----------><----16----><-----------64---------->
 
-    Todas las direcciones de RedIris empiean por 2001 ya que los 3 primeros bits deben ser 001 y la TLA ID es 0x0001.
-    Solo existen desde 2001:0000::/29 hasta 2001:07F8::/29. Las demás no estan cedidas usando esta asignación.
-    De 2001:0800::/29 a 2001:FFF8::/29 uso futuro.
+    Todas las direcciones de RedIris empiean por 2001 ya que los 3 primeros bits deben
+    ser 001 y la TLA ID es 0x0001. Solo existen desde 2001:0000::/29 hasta 2001:07F8::/29.
+    Las demás no estan cedidas usando esta asignación.
+    De 2001:0800::/29 a 2001:FFF8::/29 uso futuro. (viendo las direcciones que esta encontrando
+    con las url no se yo si esto esta bien...)
 
 #### Honeypot
 
