@@ -117,8 +117,7 @@
 
 #### Honeypot
 
-#### Scripts de búsqueda, conexión, esqueleto y esquema.
-
+https://github.com/threatstream/mhn
 
 #### Objetivos semanales
 - Tener mirado el honeypot bien (Hecho)
