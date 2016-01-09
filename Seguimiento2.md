@@ -9,9 +9,9 @@
 #### BOT
 
 1. Modular -> Ampliable por terceros.
-2. Mantenimiento de URL
-3. Encolar trabajos
-4. Conexion centralizada para guardar datos
+1. Mantenimiento de URL
+1. Encolar trabajos
+1. Conexion centralizada para guardar datos
 5. Módulos básicos:
 5. 1. De Dispensador
 5. 1. 1. IPv4 mapped:
