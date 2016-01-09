@@ -22,13 +22,21 @@
 5. 2. 3. UDP
 5. 2. 4. Banner Grabbing
 
-
-
 6. Parametrización de módulos
 
 #### BD
 
 1. Cerrar estructura fija
+1.1. IP
+1.2. Estado(Activo/Inactivo)
+1.3. Filtrado
+1.4. (Puerto, Banner)
+1.5. Timestamp escaneo
+
+Tablas "de referencia"
+1. Vision Actual
+2. Historico de cambios
+
 2. Servicio asociado, no conexion directa, para permitir postproceso.
 
 #### POST-PROCESO
