@@ -8,7 +8,7 @@
 
 #### BOT
 
-https://github.com/SC12K/PFM_IPv6Disc/blob/master/BotSearcher/propuestaUMLBotSearcher.png
+[https://github.com/SC12K/PFM_IPv6Disc/blob/master/BotSearcher/propuestaUMLBotSearcher.png](UMLBotSearcher)
 
 1. Modular -> Ampliable por terceros.
 1. Mantenimiento de URL
