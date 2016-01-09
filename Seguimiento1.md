@@ -121,6 +121,6 @@
 
 
 #### Objetivos semanales
-- Tener mirado el honeypot bien
-- Elegir VPS, broker, etc.
-- Terminar las lecturas y añadir lo encontrado a reglas
+- Tener mirado el honeypot bien (Hecho)
+- Elegir VPS, broker, etc. (Hecho)
+- Terminar las lecturas y añadir lo encontrado a reglas (Formación continua=)
