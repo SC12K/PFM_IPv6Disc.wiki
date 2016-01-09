@@ -12,11 +12,11 @@
 1. Mantenimiento de URL
 1. Encolar trabajos
 1. Conexion centralizada para guardar datos
-5. Módulos básicos:
-5. 1. De Dispensador
-5. 1. 1. IPv4 mapped:
-5. 1. 2. "DNS"
-5. 2. De "implementacion ataque"
+1. Módulos básicos:
+1. 2. De Dispensador
+1. 2. 1. IPv4 mapped:
+1. 2. 2. "DNS"
+1. 2. De "implementacion ataque"
 5. 2. 1. Ping
 5. 2. 2. Sync
 5. 2. 3. UDP
