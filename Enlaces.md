@@ -2,6 +2,9 @@
 
 ##### [Home](Home)
 
+
+[https://www.sans.org/reading-room/whitepapers/detection/complete-guide-ipv6-attack-defense-33904] (Oro)
+
 ### Mail de pablo (Lectura oblligada):
 
 [https://www.ripe.net/publications/docs/ripe-655#intro](https://www.ripe.net/publications/docs/ripe-655#intro)
