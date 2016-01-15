@@ -3,7 +3,7 @@
 ##### [Home](Home)
 
 
-[https://www.sans.org/reading-room/whitepapers/detection/complete-guide-ipv6-attack-defense-33904] (Oro)
+[Oro] (https://www.sans.org/reading-room/whitepapers/detection/complete-guide-ipv6-attack-defense-33904)
 
 ### Mail de pablo (Lectura oblligada):
 
