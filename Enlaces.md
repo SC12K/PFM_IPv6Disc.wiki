@@ -2,9 +2,6 @@
 
 ##### [Home](Home)
 
-
-[Oro] (https://www.sans.org/reading-room/whitepapers/detection/complete-guide-ipv6-attack-defense-33904)
-
 ### Mail de pablo (Lectura oblligada):
 
 [https://www.ripe.net/publications/docs/ripe-655#intro](https://www.ripe.net/publications/docs/ripe-655#intro)
@@ -47,6 +44,8 @@
 
 [WhoIs IPv6](http://www.potaroo.net/cgi-bin/ipv6addr): da info sobre el tipo de IPv6
 Ejemplo con el elmundo.es ([info](http://www.potaroo.net/cgi-bin/ipv6addr?pfx=2001%3A67c%3A2294%3A1000%3A%3Af109), ping -6 para sacar IPv6)
+
+[Sans guia para rastreo de IPv6] (https://www.sans.org/reading-room/whitepapers/detection/complete-guide-ipv6-attack-defense-33904)
 
 
 [Base de datos de IPv6 2014](https://www.myip.ms/browse/comp_ip6/IPv6_Address_Database)
