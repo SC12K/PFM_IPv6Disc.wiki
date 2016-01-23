@@ -2,6 +2,12 @@
 
 ##### [Home](Home)
 
+### Bibliografia
+
+[Descubrimiento y barrido de nodos remotos en IPv6 (tesis)](https://itsis-mx.googlecode.com/git/Thesis-spanish.pdf)
+
+
+
 ### Mail de pablo (Lectura oblligada):
 
 [https://www.ripe.net/publications/docs/ripe-655#intro](https://www.ripe.net/publications/docs/ripe-655#intro)
