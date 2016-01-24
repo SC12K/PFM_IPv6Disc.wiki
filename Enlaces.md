@@ -62,6 +62,7 @@ Ejemplo con el elmundo.es ([info](http://www.potaroo.net/cgi-bin/ipv6addr?pfx=20
 - https://www.sixxs.net/wiki/IPv6_Enabled_VPS_Hosting
 - Tips para manejar IPv6 en un VPS linux: 
     https://www.digitalocean.com/community/tutorials/how-to-configure-tools-to-use-ipv6-on-a-linux-vps
+- [ARPnetworks] (https://arpnetworks.com/) <-- VPS elegido
 
 ### CodeStyle, Comentarios y Documentación del Código
 
