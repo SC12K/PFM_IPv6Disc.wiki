@@ -52,7 +52,7 @@
 Ejemplo con el elmundo.es ([info](http://www.potaroo.net/cgi-bin/ipv6addr?pfx=2001%3A67c%3A2294%3A1000%3A%3Af109), ping -6 para sacar IPv6)
 
 [Sans guia para rastreo de IPv6] (https://www.sans.org/reading-room/whitepapers/detection/complete-guide-ipv6-attack-defense-33904)
-
+[DE PAGO. On Reconnaissance with IPv6: A Pattern-Based Scanning Approach] (http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?reload=true&arnumber=7299913)
 
 [Base de datos de IPv6 2014](https://www.myip.ms/browse/comp_ip6/IPv6_Address_Database)
 ### VPS y brokers
