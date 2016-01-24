@@ -55,7 +55,7 @@ Ejemplo con el elmundo.es ([info](http://www.potaroo.net/cgi-bin/ipv6addr?pfx=20
 
 [DE PAGO. On Reconnaissance with IPv6: A Pattern-Based Scanning Approach] (http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?reload=true&arnumber=7299913)
 
-[Base de datos de IPv6 2014](https://www.myip.ms/browse/comp_ip6/IPv6_Address_Database)
+[Base de datos de IPv6 2014](https://www.myip.ms/browse/comp_ip6/IPv6_Address_Database) <--- Muestra los rangos repartidos a un motón de hostings :dancer: 
 ### VPS y brokers
 - https://en.wikipedia.org/wiki/List_of_IPv6_tunnel_brokers
 - http://hosting.4or6.com/
