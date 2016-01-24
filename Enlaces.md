@@ -53,7 +53,9 @@ Ejemplo con el elmundo.es ([info](http://www.potaroo.net/cgi-bin/ipv6addr?pfx=20
 
 [Sans guia para rastreo de IPv6] (https://www.sans.org/reading-room/whitepapers/detection/complete-guide-ipv6-attack-defense-33904)
 
-[DE PAGO. On Reconnaissance with IPv6: A Pattern-Based Scanning Approach] (http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?reload=true&arnumber=7299913)
+[**De pago** On Reconnaissance with IPv6: A Pattern-Based Scanning Approach] (http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?reload=true&arnumber=7299913)
+
+[**De pago** The analysis of Internet worm modeling in IPv4 and IPv6 networks](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=5705188&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D5705188)
 
 [Base de datos de IPv6 2014](https://www.myip.ms/browse/comp_ip6/IPv6_Address_Database) <--- Muestra los rangos repartidos a un motón de hostings :dancer: 
 ### VPS y brokers
