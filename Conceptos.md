@@ -2,6 +2,7 @@
 
 ##### [Home](Home)
 Contenido
+
 1. Introducción
 1. Obtención de direcciones
  1. DNS
