@@ -1,9 +1,9 @@
-# IPv6 Discovering
+# BOA: Buscando Oro en el Ártico
+
+- La busqueda de 3 jovenes por el inmenso mundo IPv6 -
 
 ### [Descripción](Descripcion)
-### [Tareas](Tareas)
+### [Conceptos e investigación](Conceptos)
+### [Estructura del Sistema](Sistema)
 ### [Organización Del Repositorio](RepoOrg)
-### [Herramientas](Herramientas)
 ### [Enlaces de Interés](Enlaces)
-### [Seguimientos](Seguimientos)
-### [Draft de reglas](Draft de reglas)
