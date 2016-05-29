@@ -1,6 +1,5 @@
 # Buscando Oro en el Ártico (BOA):
-##Monitorización Descubrimiento y Analisi de Redes IPv6 
-####La busqueda de 3 jovenes por el inmenso mundo IPv6
+###Monitorización Descubrimiento y Analisi de Redes IPv6 
 
 ### [Descripción](Descripcion)
 Pequeña descripción y contexto del proyecto.
